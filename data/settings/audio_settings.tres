@@ -1,62 +1,6 @@
 [gd_resource type="Resource" script_class="AudioSettings" format=3 uid="uid://3tnlkmvtj15t"]
 
-[ext_resource type="AudioStream" uid="uid://ewyokcbjb21u" path="res://assets/sound/music/Main theme no drums and fisa.mp3" id="1_o3x4k"]
 [ext_resource type="Script" uid="uid://ut62xjeqll8s" path="res://src/settings/audio_settings.gd" id="1_q4cer"]
-[ext_resource type="AudioStream" uid="uid://b2xgo0j0kqa01" path="res://assets/sound/sfx/fight_hit.ogg" id="1_wrs77"]
-[ext_resource type="AudioStream" uid="uid://7k4r0b1egqd" path="res://assets/sound/sfx/combattimento_perso.ogg" id="2_0t1se"]
-[ext_resource type="AudioStream" uid="uid://dn1f2eel25b4v" path="res://assets/sound/sfx/button.ogg" id="2_3enml"]
-[ext_resource type="AudioStream" uid="uid://bn625gir45b6o" path="res://assets/sound/sfx/combattimento_vinto.ogg" id="3_k5sht"]
-[ext_resource type="AudioStream" uid="uid://30bot2ctlbhv" path="res://assets/sound/sfx/chiave.ogg" id="5_3enml"]
-[ext_resource type="AudioStream" uid="uid://ba6yel7aho7d2" path="res://assets/sound/sfx/livello_completato.ogg" id="6_0t1se"]
-[ext_resource type="AudioStream" uid="uid://bi3d48olda8wt" path="res://assets/sound/sfx/shift.ogg" id="6_pen7n"]
-[ext_resource type="AudioStream" uid="uid://cvncsahg0o4p5" path="res://assets/sound/music/Main theme official.mp3" id="6_v4a4l"]
-[ext_resource type="AudioStream" uid="uid://cp6uooem5bw57" path="res://assets/sound/sfx/sheep_1.ogg" id="7_x7nhi"]
-[ext_resource type="AudioStream" uid="uid://ue5fjx737fsp" path="res://assets/sound/sfx/inizio_livello.ogg" id="7_yoil0"]
-[ext_resource type="AudioStream" uid="uid://cjsfulgcasrkf" path="res://assets/sound/sfx/sheep_2.ogg" id="8_vfngt"]
-[ext_resource type="AudioStream" uid="uid://di7ebswt4lx66" path="res://assets/sound/sfx/sheep_3.ogg" id="9_18btl"]
-[ext_resource type="AudioStream" uid="uid://b2sdj3irme6cp" path="res://assets/sound/sfx/bump.ogg" id="9_k5sht"]
-[ext_resource type="AudioStream" uid="uid://cquklbbts8vgw" path="res://assets/sound/sfx/sheep_happy.ogg" id="12_yoil0"]
-[ext_resource type="AudioStream" uid="uid://csonxhd62of7j" path="res://assets/sound/sfx/arma.ogg" id="14_3a428"]
-
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_i0f20"]
-random_pitch = 1.4983071
-streams_count = 1
-stream_0/stream = ExtResource("1_wrs77")
-
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_afdje"]
-random_pitch = 1.08
-streams_count = 1
-
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_y1g2g"]
-random_pitch = 1.08
-streams_count = 1
-
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_k5sht"]
-streams_count = 3
-stream_0/stream = ExtResource("7_x7nhi")
-stream_1/stream = ExtResource("8_vfngt")
-stream_2/stream = ExtResource("9_18btl")
-
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_3enml"]
-random_pitch = 1.3348398
-streams_count = 1
-stream_0/stream = ExtResource("6_pen7n")
 
 [resource]
 script = ExtResource("1_q4cer")
-menu_music = ExtResource("6_v4a4l")
-game_music = ExtResource("1_o3x4k")
-button_hover = SubResource("AudioStreamRandomizer_afdje")
-button_click = ExtResource("2_3enml")
-level_start = ExtResource("7_yoil0")
-pawn_move = SubResource("AudioStreamRandomizer_y1g2g")
-pawn_bump = ExtResource("9_k5sht")
-shift = SubResource("AudioStreamRandomizer_3enml")
-key_pickup = ExtResource("5_3enml")
-weapon_pickup = ExtResource("14_3a428")
-attack = SubResource("AudioStreamRandomizer_i0f20")
-combat_win = ExtResource("3_k5sht")
-combat_lose = ExtResource("2_0t1se")
-sheep_escape = SubResource("AudioStreamRandomizer_k5sht")
-sheep_caught = ExtResource("12_yoil0")
-level_complete = ExtResource("6_0t1se")
