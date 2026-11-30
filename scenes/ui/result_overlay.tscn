@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://ceuii2jqsd8ur"]
+
+[ext_resource type="Script" uid="uid://cvhj32ke6tr0l" path="res://scenes/ui/result_overlay.gd" id="1_script"]
+[ext_resource type="Script" uid="uid://b3s6qvha5h3xh" path="res://src/ui/feedback_button.gd" id="fb_script"]
+
+[node name="ResultOverlay" type="CanvasLayer" unique_id=1594928752]
+layer = 20
+script = ExtResource("1_script")
+
+[node name="Root" type="Control" parent="." unique_id=1995752374]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="Root" unique_id=2101500964]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.75)
+
+[node name="Center" type="CenterContainer" parent="Root" unique_id=608714569]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="Root/Center" unique_id=132621535]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"OverlayPanel"
+
+[node name="Margin" type="MarginContainer" parent="Root/Center/Panel" unique_id=298634361]
+layout_mode = 2
+theme_override_constants/margin_left = 56
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 56
+theme_override_constants/margin_bottom = 40
+
+[node name="Column" type="VBoxContainer" parent="Root/Center/Panel/Margin" unique_id=737230218]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="TitleLabel" type="Label" parent="Root/Center/Panel/Margin/Column" unique_id=1551867962]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"OverlayTitleLabel"
+text = "Title"
+horizontal_alignment = 1
+
+[node name="MessageLabel" type="Label" parent="Root/Center/Panel/Margin/Column" unique_id=1878121943]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(640, 0)
+layout_mode = 2
+text = "Message"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Buttons" type="HBoxContainer" parent="Root/Center/Panel/Margin/Column" unique_id=1083915338]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="PrimaryButton" type="Button" parent="Root/Center/Panel/Margin/Column/Buttons" unique_id=866905368]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(330, 90)
+clip_contents = true
+layout_mode = 2
+theme_type_variation = &"OverlayPrimaryButton"
+text = "OK"
+script = ExtResource("fb_script")
+
+[node name="SecondaryButton" type="Button" parent="Root/Center/Panel/Margin/Column/Buttons" unique_id=896237719]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(330, 90)
+clip_contents = true
+layout_mode = 2
+theme_type_variation = &"SecondaryButton"
+text = "Cancel"
+script = ExtResource("fb_script")

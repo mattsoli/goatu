@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PlayerDefinition" format=3 uid="uid://bkwdw0mjinc5p"]
+
+[ext_resource type="Texture2D" uid="uid://dy3a48gw8sxyg" path="res://assets/entities/icona_player.png" id="1_iw7dq"]
+[ext_resource type="Script" uid="uid://wh2s4o0hc0u0" path="res://src/settings/player_definition.gd" id="1_jach6"]
+[ext_resource type="PackedScene" uid="uid://cfvwx1pigwsma" path="res://data/visuals/combat/player_combat.tscn" id="2_iw7dq"]
+[ext_resource type="Texture2D" uid="uid://dpwpo34lpcput" path="res://assets/entities/Baddù.png" id="3_yihvq"]
+
+[resource]
+script = ExtResource("1_jach6")
+display_name = "Baddu"
+color = Color(0.4, 0.6, 1, 0)
+board_texture = ExtResource("1_iw7dq")
+combat_texture = ExtResource("3_yihvq")
+combat_scene = ExtResource("2_iw7dq")

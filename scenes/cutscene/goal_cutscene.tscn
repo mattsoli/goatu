@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://wdmr6lonowty"]
+
+[ext_resource type="Script" uid="uid://s0dk1gak8atn" path="res://scenes/cutscene/goal_cutscene.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://cckuk7xqntwu0" path="res://scenes/stage/stage_actor.tscn" id="2_actor"]
+
+[node name="GoalCutscene" type="CanvasLayer" unique_id=1376037287]
+layer = 10
+script = ExtResource("1_script")
+
+[node name="Root" type="Control" parent="." unique_id=1174390122]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PlayerActor" parent="Root" unique_id=780845560 instance=ExtResource("2_actor")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 420.0
+offset_top = 330.0
+offset_right = 840.0
+offset_bottom = 750.0
+
+[node name="SheepActor" parent="Root" unique_id=1367009619 instance=ExtResource("2_actor")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1180.0
+offset_top = 450.0
+offset_right = 1600.0
+offset_bottom = 870.0

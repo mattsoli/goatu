@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="ArrowSettings" format=3 uid="uid://1yngkdi74xe"]
+
+[ext_resource type="Script" uid="uid://3wh0dmhnw8r1" path="res://src/settings/arrow_settings.gd" id="1_o0hv2"]
+
+[resource]
+script = ExtResource("1_o0hv2")

@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://ds1e3yh1vj5ka"]
+
+[ext_resource type="Script" uid="uid://cd02jrtl3lryk" path="res://scenes/main_menu/main_menu.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://ckyr32hnmu5sf" path="res://assets/ui/Ombra_baddu_menu.png" id="2_3ovsr"]
+[ext_resource type="Texture2D" uid="uid://dm6h1b0xqgr5c" path="res://assets/ui/Ombra_capra_menu.png" id="4_5seab"]
+[ext_resource type="Texture2D" uid="uid://dpwpo34lpcput" path="res://assets/entities/Baddù.png" id="4_wem23"]
+[ext_resource type="Texture2D" uid="uid://c4d0rx863a5" path="res://assets/entities/Pecora.png" id="5_5seab"]
+[ext_resource type="Script" uid="uid://dhrvrk1jkhm4s" path="res://src/ui/audio_toggle_button.gd" id="audio_script"]
+[ext_resource type="Script" uid="uid://b3s6qvha5h3xh" path="res://src/ui/feedback_button.gd" id="fb_script"]
+
+[node name="MainMenu" type="Control" unique_id=973108051]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="BackgroundColor" type="ColorRect" parent="." unique_id=1898664341]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.06, 0.07, 0.09, 1)
+
+[node name="BackgroundTexture" type="TextureRect" parent="." unique_id=287320162]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Decorations" type="Node2D" parent="." unique_id=278108132]
+
+[node name="OmbraBadduMenu" type="Sprite2D" parent="Decorations" unique_id=306939396]
+position = Vector2(501, 936)
+texture = ExtResource("2_3ovsr")
+
+[node name="Decoration1" type="Sprite2D" parent="Decorations" unique_id=1445076250]
+position = Vector2(568, 623)
+texture = ExtResource("4_wem23")
+
+[node name="OmbraCapraMenu" type="Sprite2D" parent="Decorations" unique_id=1964972018]
+position = Vector2(1351, 911)
+texture = ExtResource("4_5seab")
+
+[node name="Decoration2" type="Sprite2D" parent="Decorations" unique_id=1196664592]
+position = Vector2(1335.9999, 777)
+texture = ExtResource("5_5seab")
+
+[node name="Header" type="VBoxContainer" parent="." unique_id=1280408916]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 30.0
+offset_bottom = 400.0
+grow_horizontal = 2
+mouse_filter = 2
+
+[node name="Logo" type="TextureRect" parent="Header" unique_id=326213131]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(900, 360)
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TitleLabel" type="Label" parent="Header" unique_id=536337983]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"TitleLabel"
+text = "Goatù"
+horizontal_alignment = 1
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1358800629]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PlayButton" type="Button" parent="Center" unique_id=1973525640]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(396, 169)
+clip_contents = true
+layout_mode = 2
+theme_type_variation = &"PrimaryButton"
+script = ExtResource("fb_script")
+
+[node name="Footer" type="CenterContainer" parent="." unique_id=963841181]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -220.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="FooterLogo" type="TextureRect" parent="Footer" unique_id=1481398538]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(420, 160)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1091356863]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 130.0
+grow_horizontal = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="Buttons" type="HBoxContainer" parent="MarginContainer" unique_id=1623847740]
+layout_mode = 2
+theme_override_constants/separation = 24
+metadata/_edit_use_anchors_ = true
+
+[node name="MusicButton" type="Button" parent="MarginContainer/Buttons" unique_id=64603044]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"IconButton"
+flat = true
+script = ExtResource("audio_script")
+
+[node name="SoundButton" type="Button" parent="MarginContainer/Buttons" unique_id=852239438]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 2
+focus_mode = 0
+theme_type_variation = &"IconButton"
+flat = true
+script = ExtResource("audio_script")
+channel = 1
+
+[node name="LevelsButton" type="Button" parent="MarginContainer/Buttons" unique_id=2037870275]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(420, 200)
+layout_mode = 2
+size_flags_horizontal = 10
+focus_mode = 0
+theme_type_variation = &"LevelsButton"
+script = ExtResource("fb_script")

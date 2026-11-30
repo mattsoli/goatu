@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3 uid="uid://tivb0cr6elfe"]
+
+[ext_resource type="PackedScene" uid="uid://bsht7piqt5mu3" path="res://data/visuals/combat/enemy_basic_combat.tscn" id="1_u6b6f"]
+[ext_resource type="Texture2D" uid="uid://d1n2rp36mdtrj" path="res://assets/entities/Pipistrello.png" id="2_u6b6f"]
+[ext_resource type="Script" uid="uid://bgxeok7o21s3k" path="res://src/settings/enemy_definition.gd" id="3_shgpb"]
+[ext_resource type="Texture2D" uid="uid://dljk67lk4h8i3" path="res://assets/entities/icona_pipistrello.png" id="4_apqdg"]
+
+[resource]
+script = ExtResource("3_shgpb")
+attack = 4
+combat_texture = ExtResource("2_u6b6f")
+combat_scene = ExtResource("1_u6b6f")
+id = &"enemy_pipistrello"
+display_name = "Vampiru"
+color = Color(0.8509804, 0.3019608, 0.34901962, 0)
+label = "E"
+texture = ExtResource("4_apqdg")

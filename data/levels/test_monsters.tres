@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="LevelDefinition" format=3 uid="uid://d315bpdsrc82p"]
+
+[ext_resource type="Resource" uid="uid://byd1fi3gfodd0" path="res://data/levels/default_legend.tres" id="1_mi1ks"]
+[ext_resource type="Script" uid="uid://cv6c2l4dtfiiv" path="res://src/settings/level_definition.gd" id="2_sak70"]
+
+[resource]
+script = ExtResource("2_sak70")
+display_name = "Second test"
+legend = ExtResource("1_mi1ks")
+tiles_layout = ". . . . . .
+. . . . . .
+. . . . . .
+. . . G . .
+. . . . . .
+. . . . . ."
+entities_layout = "P . B f F .
+. . . . . G
+. . w W . O
+. . K . . i
+Z . . . . u
+. S s R n ."
+arrows_layout = ". . . . . .
+. . . . . .
+. . . . . .
+. . . . . .
+. . . . . .
+. . . . . ."

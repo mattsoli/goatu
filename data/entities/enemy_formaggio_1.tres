@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3 uid="uid://by3qp4o7owa3c"]
+
+[ext_resource type="PackedScene" uid="uid://bsht7piqt5mu3" path="res://data/visuals/combat/enemy_basic_combat.tscn" id="1_jifqd"]
+[ext_resource type="Texture2D" uid="uid://bjd22hyferxn4" path="res://assets/entities/Casumarzo.png" id="2_136pp"]
+[ext_resource type="Script" uid="uid://bgxeok7o21s3k" path="res://src/settings/enemy_definition.gd" id="3_llpgv"]
+[ext_resource type="Texture2D" uid="uid://cxr005ilxr5nv" path="res://assets/entities/icona_formaggio.png" id="4_8c3if"]
+
+[resource]
+script = ExtResource("3_llpgv")
+combat_texture = ExtResource("2_136pp")
+combat_scene = ExtResource("1_jifqd")
+id = &"enemy_formaggio_1"
+display_name = "Fat Casumarzu"
+color = Color(0.8509804, 0.3019608, 0.34901962, 0)
+label = "E"
+texture = ExtResource("4_8c3if")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3 uid="uid://b12vnopv344lh"]
+
+[ext_resource type="PackedScene" uid="uid://bsht7piqt5mu3" path="res://data/visuals/combat/enemy_basic_combat.tscn" id="1_jnkkl"]
+[ext_resource type="Texture2D" uid="uid://bki2srt80o06a" path="res://assets/entities/Golem.png" id="2_jnkkl"]
+[ext_resource type="Script" uid="uid://bgxeok7o21s3k" path="res://src/settings/enemy_definition.gd" id="3_kn6gm"]
+[ext_resource type="Texture2D" uid="uid://dwyw28nnnucd7" path="res://assets/entities/icona_golem.png" id="4_2is1h"]
+
+[resource]
+script = ExtResource("3_kn6gm")
+attack = 4
+combat_texture = ExtResource("2_jnkkl")
+combat_scene = ExtResource("1_jnkkl")
+id = &"enemy_golem"
+display_name = "Colossu"
+color = Color(0.8509804, 0.3019608, 0.34901962, 0)
+label = "E"
+texture = ExtResource("4_2is1h")

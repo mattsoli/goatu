@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="LevelLegend" format=3 uid="uid://byd1fi3gfodd0"]
+
+[ext_resource type="Script" uid="uid://baql7puxghbkh" path="res://src/settings/entity_definition.gd" id="1_sytgo"]
+[ext_resource type="Resource" uid="uid://bu7vlhgl1ttld" path="res://data/entities/key.tres" id="2_t1al5"]
+[ext_resource type="Resource" uid="uid://y4rljoka5v6" path="res://data/entities/enemy_orco.tres" id="3_7v1qr"]
+[ext_resource type="Resource" uid="uid://lmcqfsgo5wsm" path="res://data/entities/enemy_bandito.tres" id="4_muo0n"]
+[ext_resource type="Resource" uid="uid://by3qp4o7owa3c" path="res://data/entities/enemy_formaggio_1.tres" id="5_0bw7i"]
+[ext_resource type="Resource" uid="uid://h0mjp3aqu158" path="res://data/entities/weapon_basic.tres" id="5_t1al5"]
+[ext_resource type="Resource" uid="uid://d2mn76v4khw8y" path="res://data/entities/enemy_formaggio_2.tres" id="6_3dtku"]
+[ext_resource type="Script" uid="uid://vlkf1ndjaoxp" path="res://src/settings/level_legend.gd" id="6_jc335"]
+[ext_resource type="Script" uid="uid://cw13whhvesxmr" path="res://src/settings/tile_definition.gd" id="7_dbm7q"]
+[ext_resource type="Resource" uid="uid://b12vnopv344lh" path="res://data/entities/enemy_golem.tres" id="7_h6r3y"]
+[ext_resource type="Resource" uid="uid://b1m567jort8ih" path="res://data/tiles/floor.tres" id="8_df18x"]
+[ext_resource type="Resource" uid="uid://ch3j1n6p6yhl1" path="res://data/entities/enemy_pupazzo.tres" id="8_eoixo"]
+[ext_resource type="Resource" uid="uid://ceeqlavbqqe5p" path="res://data/tiles/wall.tres" id="9_i1py4"]
+[ext_resource type="Resource" uid="uid://tivb0cr6elfe" path="res://data/entities/enemy_pipistrello.tres" id="9_jkjtn"]
+[ext_resource type="Resource" uid="uid://dqb7paw44lhu3" path="res://data/entities/enemy_ragno.tres" id="10_01t5m"]
+[ext_resource type="Resource" uid="uid://d002sx1i2c56q" path="res://data/tiles/goal.tres" id="10_av567"]
+[ext_resource type="Resource" uid="uid://mk26cthid2q4" path="res://data/entities/enemy_ratto.tres" id="11_aon2o"]
+[ext_resource type="Resource" uid="uid://da1kqev3sfk0y" path="res://data/entities/enemy_scheletro_1.tres" id="12_mmwie"]
+[ext_resource type="Resource" uid="uid://dgh5r863vfupe" path="res://data/entities/enemy_scheletro_2.tres" id="13_cibt4"]
+[ext_resource type="Resource" uid="uid://cq3tetk7hijoy" path="res://data/entities/enemy_zombie.tres" id="14_60lmd"]
+
+[resource]
+script = ExtResource("6_jc335")
+tiles = Dictionary[String, ExtResource("7_dbm7q")]({
+"#": ExtResource("9_i1py4"),
+".": ExtResource("8_df18x"),
+"G": ExtResource("10_av567")
+})
+entities = Dictionary[String, ExtResource("1_sytgo")]({
+"B": ExtResource("4_muo0n"),
+"F": ExtResource("6_3dtku"),
+"G": ExtResource("7_h6r3y"),
+"K": ExtResource("2_t1al5"),
+"O": ExtResource("3_7v1qr"),
+"R": ExtResource("11_aon2o"),
+"S": ExtResource("13_cibt4"),
+"Z": ExtResource("14_60lmd"),
+"f": ExtResource("5_0bw7i"),
+"i": ExtResource("9_jkjtn"),
+"n": ExtResource("10_01t5m"),
+"s": ExtResource("12_mmwie"),
+"u": ExtResource("8_eoixo"),
+"w": ExtResource("5_t1al5")
+})

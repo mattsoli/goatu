@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3 uid="uid://y4rljoka5v6"]
+
+[ext_resource type="PackedScene" uid="uid://bsht7piqt5mu3" path="res://data/visuals/combat/enemy_basic_combat.tscn" id="1_24wtj"]
+[ext_resource type="Texture2D" uid="uid://cqumy7qlhhhd" path="res://assets/entities/Orco.png" id="2_24wtj"]
+[ext_resource type="Script" uid="uid://bgxeok7o21s3k" path="res://src/settings/enemy_definition.gd" id="3_n03hb"]
+[ext_resource type="Texture2D" uid="uid://8k0rikd8x65q" path="res://assets/entities/icona_orco.png" id="4_seck1"]
+
+[resource]
+script = ExtResource("3_n03hb")
+attack = 6
+combat_texture = ExtResource("2_24wtj")
+combat_scene = ExtResource("1_24wtj")
+id = &"enemy_orco"
+display_name = "Orcu"
+color = Color(0.8509804, 0.3019608, 0.34901962, 0)
+label = "E"
+texture = ExtResource("4_seck1")

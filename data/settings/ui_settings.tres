@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="UiSettings" format=3 uid="uid://bpy3ki548qwwg"]
+
+[ext_resource type="Script" uid="uid://cxef3gkjrdiuv" path="res://src/settings/ui/ui_transition.gd" id="1_0c2jj"]
+[ext_resource type="Script" uid="uid://wdl32q0sit3m" path="res://src/settings/ui/ui_animation.gd" id="2_dbu1s"]
+[ext_resource type="Script" uid="uid://csriqntp7scqs" path="res://src/settings/ui/button_state_effect.gd" id="2_j2qu1"]
+[ext_resource type="Script" uid="uid://blp5rf3kj6aep" path="res://src/settings/ui/screen_background.gd" id="3_wdt5l"]
+[ext_resource type="Script" uid="uid://cdm51gpmru5x7" path="res://src/settings/ui/button_feedback.gd" id="4_qpioc"]
+[ext_resource type="Script" uid="uid://sksk5nd5xv6r" path="res://src/settings/ui/ui_settings.gd" id="5_qpioc"]
+[ext_resource type="Theme" uid="uid://ccuhfibspu2e5" path="res://data/settings/ui_theme.tres" id="6_dbu1s"]
+[ext_resource type="Texture2D" uid="uid://creiwito1akac" path="res://assets/ui/Fondo.jpg" id="6_pthnc"]
+[ext_resource type="Texture2D" uid="uid://d1n1hd5e70au7" path="res://assets/ui/Fondo_menu.jpg" id="7_pthnc"]
+[ext_resource type="Texture2D" uid="uid://bjapvef1s0kt7" path="res://assets/ui/Titolo.png" id="7_qpioc"]
+[ext_resource type="Texture2D" uid="uid://bnc7426rnyvpu" path="res://assets/ui/stardice_logo.png" id="8_c8vmv"]
+[ext_resource type="Texture2D" uid="uid://737um73bjwtc" path="res://assets/ui/pulsante_musica_off.png" id="9_ignwl"]
+[ext_resource type="Texture2D" uid="uid://c2kje1dmjw2pd" path="res://assets/ui/pulsante_musica_on.png" id="10_c8vmv"]
+[ext_resource type="Texture2D" uid="uid://bsxkr54syasbv" path="res://assets/ui/pulsante_suoni_off.png" id="12_dabjp"]
+[ext_resource type="Texture2D" uid="uid://ccnmux2q8lce2" path="res://assets/ui/pulsante_suoni_on.png" id="13_bya7h"]
+
+[sub_resource type="Resource" id="Resource_pthnc"]
+script = ExtResource("1_0c2jj")
+start_scale = Vector2(0.92, 0.92)
+duration = 0.35
+transition = 7
+
+[sub_resource type="Resource" id="Resource_qpioc"]
+script = ExtResource("2_j2qu1")
+scale = Vector2(1.08, 1.08)
+offset = Vector2(0, -4)
+
+[sub_resource type="Resource" id="Resource_or6h7"]
+script = ExtResource("2_dbu1s")
+duration = 0.18
+transition = 10
+
+[sub_resource type="Resource" id="Resource_ey1ek"]
+script = ExtResource("2_dbu1s")
+duration = 0.08
+
+[sub_resource type="Resource" id="Resource_grpk8"]
+script = ExtResource("2_j2qu1")
+scale = Vector2(0.94, 0.94)
+offset = Vector2(0, 2)
+tint = Color(0.85, 0.85, 0.85, 1)
+
+[sub_resource type="Resource" id="Resource_j2qu1"]
+script = ExtResource("4_qpioc")
+hover = SubResource("Resource_qpioc")
+pressed = SubResource("Resource_grpk8")
+hover_animation = SubResource("Resource_or6h7")
+press_animation = SubResource("Resource_ey1ek")
+metadata/_custom_type_script = "uid://cdm51gpmru5x7"
+
+[sub_resource type="Resource" id="Resource_t4kc0"]
+script = ExtResource("3_wdt5l")
+texture = ExtResource("6_pthnc")
+
+[sub_resource type="Resource" id="Resource_ignwl"]
+script = ExtResource("1_0c2jj")
+slide_offset = Vector2(0, -60)
+duration = 0.35
+transition = 7
+
+[sub_resource type="Resource" id="Resource_dfyvy"]
+script = ExtResource("1_0c2jj")
+start_scale = Vector2(0.8, 0.8)
+duration = 0.3
+transition = 10
+
+[sub_resource type="Resource" id="Resource_7tipk"]
+script = ExtResource("3_wdt5l")
+texture = ExtResource("6_pthnc")
+
+[sub_resource type="Resource" id="Resource_c8vmv"]
+script = ExtResource("3_wdt5l")
+texture = ExtResource("7_pthnc")
+
+[sub_resource type="Resource" id="Resource_dabjp"]
+script = ExtResource("1_0c2jj")
+slide_offset = Vector2(0, 40)
+duration = 0.4
+delay = 0.2
+transition = 7
+
+[sub_resource type="Resource" id="Resource_bya7h"]
+script = ExtResource("1_0c2jj")
+slide_offset = Vector2(0, -40)
+duration = 0.99
+delay = 0.25
+transition = 1
+
+[sub_resource type="Resource" id="Resource_2rcnt"]
+script = ExtResource("1_0c2jj")
+start_scale = Vector2(0.85, 0.85)
+duration = 0.3
+transition = 10
+
+[sub_resource type="Resource" id="Resource_s2xnt"]
+script = ExtResource("1_0c2jj")
+start_scale = Vector2(0.95, 0.95)
+duration = 0.15
+easing = 0
+
+[resource]
+script = ExtResource("5_qpioc")
+theme = ExtResource("6_dbu1s")
+menu_background = SubResource("Resource_c8vmv")
+menu_logo = ExtResource("7_qpioc")
+menu_footer_logo = ExtResource("8_c8vmv")
+menu_title_appear = SubResource("Resource_bya7h")
+menu_buttons_appear = SubResource("Resource_dabjp")
+music_on_icon = ExtResource("10_c8vmv")
+music_off_icon = ExtResource("9_ignwl")
+sound_on_icon = ExtResource("13_bya7h")
+sound_off_icon = ExtResource("12_dabjp")
+level_select_background = SubResource("Resource_7tipk")
+level_buttons_appear = SubResource("Resource_dfyvy")
+game_background = SubResource("Resource_t4kc0")
+hud_appear = SubResource("Resource_ignwl")
+board_appear = SubResource("Resource_pthnc")
+overlay_appear = SubResource("Resource_2rcnt")
+overlay_disappear = SubResource("Resource_s2xnt")
+button_feedback = SubResource("Resource_j2qu1")

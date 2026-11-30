@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="BoardVisualSettings" format=3 uid="uid://dk2c08uk3p7m6"]
+
+[ext_resource type="Script" uid="uid://dnjq1chk3kbsy" path="res://src/settings/board_visual_settings.gd" id="1_58a1q"]
+[ext_resource type="Texture2D" uid="uid://betsc3vkkts2t" path="res://assets/Freccia_giu.png" id="2_b347k"]
+[ext_resource type="Texture2D" uid="uid://dyft7oygl5wtu" path="res://assets/Freccia_sinistra.png" id="2_vb1y3"]
+[ext_resource type="Texture2D" uid="uid://dml76fut4xc46" path="res://assets/Freccia_destra.png" id="3_b347k"]
+[ext_resource type="Texture2D" uid="uid://c7s7vldu1i2ow" path="res://assets/Freccia_su.png" id="4_8a2qo"]
+[ext_resource type="Script" uid="uid://3wh0dmhnw8r1" path="res://src/settings/arrow_settings.gd" id="5_vb1y3"]
+[ext_resource type="Script" uid="uid://wdl32q0sit3m" path="res://src/settings/ui/ui_animation.gd" id="6_vb1y3"]
+[ext_resource type="Texture2D" uid="uid://bmn44l8p42emy" path="res://assets/ui/icona_livello.png" id="7_b347k"]
+
+[sub_resource type="Resource" id="Resource_lfrn8"]
+script = ExtResource("5_vb1y3")
+texture_up = ExtResource("4_8a2qo")
+texture_down = ExtResource("2_b347k")
+texture_right = ExtResource("3_b347k")
+texture_left = ExtResource("2_vb1y3")
+metadata/_custom_type_script = "uid://3wh0dmhnw8r1"
+
+[sub_resource type="Resource" id="Resource_b347k"]
+script = ExtResource("6_vb1y3")
+duration = 0.08
+transition = 9
+
+[sub_resource type="Resource" id="Resource_3l686"]
+script = ExtResource("6_vb1y3")
+duration = 0.18
+transition = 10
+
+[sub_resource type="Resource" id="Resource_wmvls"]
+script = ExtResource("6_vb1y3")
+duration = 0.2
+easing = 2
+
+[sub_resource type="Resource" id="Resource_8a2qo"]
+script = ExtResource("6_vb1y3")
+
+[sub_resource type="Resource" id="Resource_avkr2"]
+script = ExtResource("6_vb1y3")
+duration = 0.3
+transition = 11
+easing = 2
+
+[resource]
+script = ExtResource("1_58a1q")
+tile_size = 160.0
+tile_gap = 0.0
+board_color = Color(0.101960786, 0.10980392, 0.14117648, 0)
+arrow = SubResource("Resource_lfrn8")
+reachable_preview_color = Color(0, 0.7490196, 0.972549, 0)
+shift_preview_color = Color(0.3062031, 0.7235851, 0.99999994, 0.18039216)
+move_animation = SubResource("Resource_8a2qo")
+shift_animation = SubResource("Resource_avkr2")
+bump_animation = SubResource("Resource_b347k")
+level_badge_offset = Vector2(0.25, -0.25)
+level_up_grow = SubResource("Resource_3l686")
+level_up_shrink = SubResource("Resource_wmvls")

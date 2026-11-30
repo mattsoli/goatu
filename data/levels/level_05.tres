@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="LevelDefinition" format=3 uid="uid://cwf2abk0kecva"]
+
+[ext_resource type="Resource" uid="uid://byd1fi3gfodd0" path="res://data/levels/default_legend.tres" id="1_squx8"]
+[ext_resource type="Script" uid="uid://cv6c2l4dtfiiv" path="res://src/settings/level_definition.gd" id="2_hb14n"]
+
+[resource]
+script = ExtResource("2_hb14n")
+legend = ExtResource("1_squx8")
+tiles_layout = ". # . . . G
+# . . # . .
+. # . # # .
+. . # . . ."
+entities_layout = ". . . w . .
+. w i . O .
+w . n . . S
+P . . K . ."
+arrows_layout = ". . . . . .
+. . ^ . . .
+. . v . . >
+. > . . ^ ."
+metadata/_custom_type_script = "uid://cv6c2l4dtfiiv"
